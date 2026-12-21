@@ -74,4 +74,4 @@ Only an explicit yes counts. "Whatever you think", "sounds good" and silence do 
 
 ## 7. Stop
 
-After the yes, save the design as `docs/work/<name>/design.md` (big) and end your turn. Do not plan or build in the same turn. The next step is `workflow:plan`.
+After the yes, save the design as `docs/work/<name>/design.md` (big) and end your turn. Do not plan or build in the same turn. The next step is `quince:plan`.

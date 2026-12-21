@@ -1,10 +1,10 @@
 {
-  "name": "workflow",
+  "name": "quince",
   "description": "Skills for planned work in forge: clarify, plan, build, review, test, and a manager that runs the plan.",
   "owner": { "name": "adeshboudh" },
   "plugins": [
     {
-      "name": "workflow",
+      "name": "quince",
       "description": "Clarify a task, plan it as checkpoints and tickets, and have a manager run the plan with workers and a reviewer.",
       "source": "./"
     }
