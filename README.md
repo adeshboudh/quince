@@ -27,7 +27,7 @@ The folder name is the plugin's name, so keep it `workflow`: the skills refer to
 
 ## What it needs
 
-`manager` starts workers with `spawn_subagent`, so it needs two profiles in `~/.forge-agent/agents/`: one that may edit (the writer) and one that is read-only (the reviewer). A plugin cannot ship profiles yet; `manager` tells you which to add if they are missing.
+`manager` starts workers with `subagent`, so it needs two profiles in `~/.forge-agent/agents/`: one that may edit (the writer) and one that is read-only (the reviewer). A plugin cannot ship profiles yet; `manager` tells you which to add if they are missing.
 
 Hooks, commands and MCP servers are not part of this plugin, and forge would not load them from one.
 
