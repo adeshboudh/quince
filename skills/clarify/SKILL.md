@@ -28,7 +28,7 @@ If no decision is left, the change is **small**: say so in one line, make it, sh
 
 Open with one sentence: what you think they want, and what is still missing.
 
-With the `ask_user` tool, put your questions on the user's screen: one to four at once, two to four options each with a line on what it means, your recommended option first. Put in one call only questions that do not depend on each other. Do nothing after calling it: your work stops, and their answers arrive as their next message.
+If you have an `ask_user` tool (forge does), use it to put your questions on the user's screen: one to four at once, two to four options each with a line on what it means, your recommended option first. Put in one call only questions that do not depend on each other. Do nothing after calling it: your work stops, and their answers arrive as their next message. Without that tool, ask the same questions in your reply, with the same options, and stop.
 
 Without it, ask in text, one at a time:
 
@@ -74,4 +74,4 @@ Only an explicit yes counts. "Whatever you think", "sounds good" and silence do 
 
 ## 7. Stop
 
-After the yes, save the design as `docs/work/<name>/design.md` (big) and end your turn. Do not plan or build in the same turn. The next step is `quince:plan`.
+After the yes, save the design as `docs/work/<name>/design.md` (big) and end your turn. Do not plan or build in the same turn. The next step is the `plan` skill.

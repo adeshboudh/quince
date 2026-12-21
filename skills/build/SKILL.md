@@ -11,7 +11,7 @@ You have no shell. You can read and edit files, but you cannot run the test, so 
 
 ## 1. Read the test
 
-Read the test the way you would run it. Find what it calls, what it passes in, and what it asserts. Write down for yourself the one failure it should give today: that is the behavior to add. If the test cannot fail the way the brief says, or asks for something impossible, stop and use `ask_manager` with the exact reason: building on a wrong test wastes the run.
+Read the test the way you would run it. Find what it calls, what it passes in, and what it asserts. Write down for yourself the one failure it should give today: that is the behavior to add. If the test cannot fail the way the brief says, or asks for something impossible, stop and ask your manager with the exact reason (the `ask_manager` tool in forge; without it, end your report with the question): building on a wrong test wastes the run.
 
 ## 2. Read only what you need
 
@@ -21,7 +21,7 @@ Then read the listed files, then the code next to them for style and helpers. Do
 
 Write the smallest change that satisfies what the test asserts. Do not add behavior the test does not ask for, rename things, tidy nearby code, or fix other problems you notice. Mention them in your report instead.
 
-Do not edit the test. Change only the files you were given: forge refuses a write anywhere else. If the work cannot be done inside them, or the test looks wrong, use `ask_manager` with the exact reason and wait. Never change the test to make it pass, and never special-case the test's inputs.
+Do not edit the test. Change only the files you were given: forge refuses a write anywhere else, and in a harness that does not, the manager checks the diff and discards the rest. If the work cannot be done inside them, or the test looks wrong, ask your manager with the exact reason (`ask_manager` in forge) and wait. Never change the test to make it pass, and never special-case the test's inputs.
 
 ## 4. Check it by reading
 
